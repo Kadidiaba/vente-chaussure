@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>sn.edu.isepat</groupId>
-	<artifactId>vente-chaussure</artifactId>
+	<artifactId>vente_chaussure</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>vente-chaussure</name>
 	<description>Boutique de vente de chaussures en ligne</description>
